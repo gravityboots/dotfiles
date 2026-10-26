@@ -21,11 +21,13 @@ bluez-obex
 bluez-tools
 bluez-utils
 bore
+bpftune-git
 brave-bin
 brightnessctl
 btop
 btrfs-assistant
 btrfs-progs
+cachy-update
 cachyos-fish-config
 cachyos-gaming-applications
 cachyos-gaming-meta
@@ -63,6 +65,7 @@ decibels
 device-mapper
 diffutils
 dkms
+dmemcg-booster
 dmidecode
 dmraid
 dnsmasq
@@ -91,7 +94,6 @@ geoclue
 gifski
 gimp
 git
-github-cli
 glances
 gnome-2048
 gnome-calculator
@@ -114,6 +116,7 @@ gnome-sudoku
 gnome-system-monitor
 gnome-text-editor
 gnome-weather
+go
 gparted
 gpu-screen-recorder
 grim
@@ -136,7 +139,7 @@ hyprland
 hyprlock
 hyprpaper
 hyprpicker
-hyprquickframe-git
+hyprpm
 hyprshot
 inetutils
 inter-font
@@ -147,6 +150,7 @@ iwd
 jfsutils
 kdeconnect
 kitty
+krita
 kvantum
 kvantum-qt5
 kvantum-theme-catppuccin-git
@@ -186,6 +190,7 @@ mdadm
 meld
 mesa-utils
 micro
+mission-center
 mkinitcpio
 modemmanager
 mousepad
@@ -210,6 +215,7 @@ nextdns-bin
 nfs-utils
 nilfs-utils
 nitch-nonerd
+noctalia
 noctalia-shell
 noto-fonts
 noto-fonts-cjk
@@ -227,6 +233,7 @@ obsidian
 octopi
 openbsd-netcat
 opencl-nvidia
+opencode-beta
 openssh
 os-prober
 osu-lazer-bin
@@ -244,18 +251,19 @@ pinta
 pipes.sh
 pipewire-alsa
 pipewire-pulse
+pkgconf
 pkgfile
 playerctl
 plocate
 plymouth
+pnpm
 polkit-gnome
-polkit-kde-agent
 poppler-glib
 power-profiles-daemon
 prismlauncher
+profile-sync-daemon
 pv
 python
-python-customtkinter
 python-defusedxml
 python-geopy
 python-packaging
@@ -287,6 +295,8 @@ showtime
 slurp
 smartmontools
 snapper
+snappy-switcher
+socat
 sof-firmware
 solaar
 soundux
@@ -306,6 +316,9 @@ sysfsutils
 system-config-printer
 termius
 termshark
+tesseract-data-deu
+tesseract-data-eng
+tesseract-data-jpn
 texlive-fontsrecommended
 the_silver_searcher
 tokyonight-gtk-theme-git
@@ -321,6 +334,7 @@ ttf-liberation
 ttf-martian-mono-nerd
 ttf-material-symbols-variable
 ttf-meslo-nerd
+ttf-monocraft-nerd
 ttf-ms-fonts
 ttf-opensans
 ufw
@@ -335,8 +349,6 @@ uwsm
 vesktop
 victus-control-bin
 vim
-vlc
-vlc-plugins-all
 vscodium-bin
 vulkan-icd-loader
 vulkan-radeon

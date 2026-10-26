@@ -217,5 +217,6 @@
     "qt-core.showWelcomePageOnActivation": false,
     "terminal.integrated.fontLigatures.enabled": true,
     "workbench.colorTheme": "Taipei Night Blackout",
+    "workbench.experimental.modernUI": true,
     // "editor.fontWeight": "450"
 }
