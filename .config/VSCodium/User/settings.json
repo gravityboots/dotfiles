@@ -1,6 +1,6 @@
 {
     "workbench.iconTheme": "catppuccin-mocha",
-    "editor.fontFamily": "'JetBrainsMono Nerd Font', 'GeistMono Nerd Font', monospace",
+    "editor.fontFamily": "'JetBrainsMono Nerd Font', 'PaperMono Nerd Font', 'GeistMono Nerd Font', monospace",
     "terminal.integrated.fontLigatures.fallbackLigatures": [
         "<--",
         "<---",
@@ -214,9 +214,14 @@
     "git.enableSmartCommit": true,
     "claudeCode.hideOnboarding": true,
     "editor.fontSize": 13,
+    // "editor.fontWeight": "450",
     "qt-core.showWelcomePageOnActivation": false,
     "terminal.integrated.fontLigatures.enabled": true,
     "workbench.colorTheme": "Taipei Night Blackout",
     "workbench.experimental.modernUI": true,
-    // "editor.fontWeight": "450"
+    "python.defaultInterpreterPath": "/home/gravityboots/.venvs/main/bin/python", // general venv path by defautl
+    "ruff.configurationPreference": "editorFirst",
+    "ruff.lint.enable": false, // disable aggressive linting, and keep formatting only
+    "ty.diagnosticMode": "off", // disable diagnostic mode type checking etc, re-enable for strict type-checking
+    "basedpyright.analysis.typeCheckingMode": "standard"
 }

@@ -40,9 +40,9 @@ export VSCODE_GALLERY_ITEM_URL="https://marketplace.visualstudio.com/items"
 export VSCODE_GALLERY_CACHE_URL="https://vscode.blob.core.windows.net/gallery/index"
 export VSCODE_GALLERY_CONTROL_URL=""
 
-export PATH=$PATH:/home/gravityboots/.spicetify
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$HOME/.platformio/penv/bin:$PATH"
+export PATH="$PATH:$HOME/.spicetify"
+# export PATH="$HOME/.platformio/penv/bin:$PATH"
 
 export GTK_IM_MODULE=fcitx
 export QT_IM_MODULE=fcitx
@@ -54,8 +54,12 @@ export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
 export EDITOR=nvim
 export VISUAL=nvim
 
-alias pipi='pip install --user --break-system-packages'
-alias pipu='pip uninstall --user --break-system-packages'
+# python personal venv
+alias py='~/.venvs/main/bin/python'
+alias pipi='uv pip install --python ~/.venvs/main/bin/python'
+alias pipu='uv pip uninstall --python ~/.venvs/main/bin/python'
+alias pipl='uv pip list --python ~/.venvs/main/bin/python'
+
 alias snvim='sudo HOME=$HOME nvim'
 alias ..='cd ..'
 alias ...='cd ../..'

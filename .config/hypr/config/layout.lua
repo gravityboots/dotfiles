@@ -24,8 +24,4 @@ hl.config({
     master = {
         new_status = "master",
     },
-
-    scrolling = {
-        fullscreen_on_one_column = true,
-    },
 })

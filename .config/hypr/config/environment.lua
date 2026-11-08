@@ -25,7 +25,6 @@ hl.env("QT_STYLE_OVERRIDE", "kvantum")
 
 -- Electron / Wayland
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "wayland")
-hl.env("WAYLAND_DISPLAY", "wayland-1")
 
 -- VSCodium marketplace
 hl.env("VSCODE_GALLERY_SERVICE_URL", "https://marketplace.visualstudio.com/_apis/public/gallery")
