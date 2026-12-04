@@ -21,7 +21,7 @@ hl.env("XCURSOR_SIZE", "24")
 -- Qt theming
 hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 hl.env("QT_QPA_PLATFORMTHEME_QT5", "qt5ct")
-hl.env("QT_STYLE_OVERRIDE", "kvantum")
+-- hl.env("QT_STYLE_OVERRIDE", "kvantum")
 
 -- Electron / Wayland
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "wayland")

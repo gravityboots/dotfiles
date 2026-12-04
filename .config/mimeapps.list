@@ -41,7 +41,8 @@ text/x-python=org.gnome.TextEditor.desktop
 text/x-java=org.gnome.TextEditor.desktop
 text/x-csrc=org.gnome.TextEditor.desktop
 text/x-c++src=org.gnome.TextEditor.desktop
-inode/directory=org.gnome.Nautilus.desktop
+# inode/directory=org.gnome.Nautilus.desktop  (before 2026-12-05)
+inode/directory=dev.noctalia.luciole.desktop
 image/x-icon=org.gnome.Loupe.desktop
 video/3gpp=org.gnome.Showtime.desktop
 application/epub+zip=org.gnome.Papers.desktop
@@ -67,6 +68,7 @@ application/x-pka=CiscoPacketTracer-9.0.1.desktop
 application/x-pkt=CiscoPacketTracer-9.0.1.desktop
 application/x-pkz=CiscoPacketTracer-9.0.1.desktop
 application/x-pksz=CiscoPacketTracer-9.0.1.desktop
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 
 [Added Associations]
 x-scheme-handler/http=zen.desktop;

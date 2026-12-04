@@ -1,0 +1,4 @@
+# User override: "Show in folder" / org.freedesktop.FileManager1 opens Luciole instead of Nautilus
+[D-BUS Service]
+Name=org.freedesktop.FileManager1
+Exec=/usr/bin/luciole --file-manager-service

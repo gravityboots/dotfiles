@@ -12,7 +12,7 @@ local ipc     = v.ipc
 -- 1. Applications
 hl.bind(mainMod .. " + Return",         hl.dsp.exec_cmd("kitty"),                      { description = "Terminal (kitty)" })
 hl.bind(mainMod .. " + SHIFT + RETURN", hl.dsp.exec_cmd("[float; size 1200 675] kitty"), { description = "Floating terminal" })
-hl.bind(mainMod .. " + E",              hl.dsp.exec_cmd("nautilus"),                   { description = "File manager (Nautilus)" })
+hl.bind(mainMod .. " + E",              hl.dsp.exec_cmd("luciole"),                   { description = "File manager (Luciole)" })
 hl.bind("XF86Calculator",               hl.dsp.exec_cmd("[float; size 400 800; pin] gnome-calculator"), { description = "Calculator" })
 
 -- 2. Shell & Panels
@@ -48,6 +48,12 @@ hl.bind("ALT + PRINT",                          hl.dsp.exec_cmd("hyprshot -m win
 hl.bind("ALT + SHIFT + PRINT",                  hl.dsp.exec_cmd("hyprshot -m window --raw | swappy -f -"),     { description = "Screenshot: window (edit)" })
 
 -- 5. Utilities
+-- local mm = v.home .. "/.local/bin/monitor-manager.sh"
+-- hl.bind(mainMod .. " + ALT + P",         hl.dsp.exec_cmd(mm .. " rotate"),      { description = "Rotate focused monitor" })
+-- hl.bind(mainMod .. " + CTRL + ALT + left",  hl.dsp.exec_cmd(mm .. " place left"),  { description = "External monitor: left of laptop" })
+-- hl.bind(mainMod .. " + CTRL + ALT + right", hl.dsp.exec_cmd(mm .. " place right"), { description = "External monitor: right of laptop" })
+-- hl.bind(mainMod .. " + CTRL + ALT + up",    hl.dsp.exec_cmd(mm .. " place up"),    { description = "External monitor: above laptop" })
+-- hl.bind(mainMod .. " + CTRL + ALT + down",  hl.dsp.exec_cmd(mm .. " place down"),  { description = "External monitor: below laptop" })
 -- hl.bind("SUPER + ALT + space",                  hl.dsp.exec_cmd("fcitx5-remote -t"))  -- keyboard language switch
 hl.bind(mainMod .. " + SHIFT + G",              hl.dsp.exec_cmd(v.home .. "/.local/bin/gamemode-toggle.sh"), { description = "Game mode toggle" }) -- gamemode toggle with script
 hl.bind(mainMod .. " + SHIFT + R",              hl.dsp.exec_cmd(ipc .. " plugin noctalia/screen_recorder:service all start portal"), { description = "Screen recorder" })
@@ -63,11 +69,13 @@ hl.bind("XF86AudioLowerVolume",     hl.dsp.exec_cmd(ipc .. " volume-down 5"),   
 hl.bind(mainMod .. " + mouse_up",   hl.dsp.exec_cmd(ipc .. " volume-up 1"),     { locked = true, description = "Volume up (fine)" })
 hl.bind(mainMod .. " + mouse_down", hl.dsp.exec_cmd(ipc .. " volume-down 1"),   { locked = true, description = "Volume down (fine)" })
 hl.bind("XF86AudioMute",            hl.dsp.exec_cmd(ipc .. " volume-mute"),     { locked = true, description = "Mute" })
-hl.bind("ALT + M",                  hl.dsp.exec_cmd(ipc .. " mic-mute"),        { locked = true, description = "Mute microphone" })
 hl.bind("XF86AudioPlay",            hl.dsp.exec_cmd(ipc .. " media toggle"),    { locked = true, description = "Play / pause" })
 hl.bind("XF86AudioPause",           hl.dsp.exec_cmd(ipc .. " media toggle"),    { locked = true, description = "Play / pause" })
 hl.bind("XF86AudioNext",            hl.dsp.exec_cmd(ipc .. " media next"),      { locked = true, description = "Next track" })
 hl.bind("XF86AudioPrev",            hl.dsp.exec_cmd(ipc .. " media previous"),  { locked = true, description = "Previous track" })
+hl.bind(mainMod .. " + M",          hl.dsp.exec_cmd(ipc .. " mic-mute"),        { locked = true, description = "Mute microphone" })
+hl.bind("ALT + M",                  hl.dsp.exec_cmd("echo \"run-shortcut toggleMute\" | socat - UNIX-CONNECT:/run/user/1000/vesktop.sock"), { locked = true, description = "Mute on Vesktop" })
+hl.bind("ALT + D",                  hl.dsp.exec_cmd("echo \"run-shortcut toggleDeafen\" | socat - UNIX-CONNECT:/run/user/1000/vesktop.sock"), { locked = true, description = "Deafen on Vesktop" })
 
 -- 7. Window & Layout Management
 hl.bind(mainMod .. " + Q",              hl.dsp.window.close(),      { description = "Close window" })

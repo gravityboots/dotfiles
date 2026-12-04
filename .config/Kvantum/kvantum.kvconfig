@@ -1,0 +1,7 @@
+[General]
+theme=gNoct-Kvantum
+# previous: theme=Kvantum-Tokyo-Night
+
+[Applications]
+# disabled 2026-12-04: "=*" applied catppuccin-mocha-blue to every Qt app, overriding [General]
+# catppuccin-mocha-blue=*

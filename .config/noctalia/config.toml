@@ -1,6 +1,6 @@
 [accessibility]
 high_contrast = false
-ui_scale = 1.2
+ui_scale = 1.1000000089406967
 
 [audio]
 enable_overdrive = true
@@ -10,14 +10,14 @@ sound_volume = 0.5
 [backdrop]
 blur_intensity = 0.5
 enabled = false
-tint_intensity = 0.29999999999999999
+tint_intensity = 0.3
 
 [bar]
 order = [ "default", "gamemode" ]
 
     [bar.default]
     auto_hide = false
-    background_opacity = 0.80000000000000004
+    background_opacity = 0.8
     border = "outline_variant"
     border_width = 0.0
     capsule = false
@@ -25,7 +25,7 @@ order = [ "default", "gamemode" ]
     capsule_opacity = 1.0
     capsule_padding = 6.0
     capsule_radius = 12
-    capsule_thickness = 0.74999998696148396
+    capsule_thickness = 0.749999986961484
     center = [ "clock" ]
     concave_edge_corners = false
     contact_shadow = false
@@ -33,7 +33,7 @@ order = [ "default", "gamemode" ]
     end = [
         "privacy",
         "tray",
-        "group:g2",
+        "group:g3",
         "network",
         "bluetooth",
         "volume",
@@ -42,7 +42,7 @@ order = [ "default", "gamemode" ]
         "notifications",
         "control-center"
     ]
-    font_scale = 0.91999998688697815
+    font_scale = 0.9199999868869781
     font_weight = 400
     hover_highlight = false
     layer = "top"
@@ -58,11 +58,11 @@ order = [ "default", "gamemode" ]
     radius_top_left = 18
     radius_top_right = 18
     reserve_space = true
-    scale = 1.2000000104308128
+    scale = 1.1000000089406967
     shadow = false
     show_on_workspace_switch = true
     smart_auto_hide = false
-    start = [ "launcher", "workspaces", "group:g1" ]
+    start = [ "group:g2", "workspaces", "group:g1" ]
     thickness = 45
     widget_spacing = 14
 
@@ -83,12 +83,24 @@ order = [ "default", "gamemode" ]
 
         [[bar.default.capsule_group]]
         accordion = true
-        accordion_direction = "start"
+        accordion_direction = "end"
         border_width = 1.0
         enabled = true
         fill = "surface_container"
         id = "g2"
-        members = [ "widget_3", "tracker", "widget_2", "printer", "summary", "widget" ]
+        members = [ "launcher", "indicator_2", "ambient-sounds", "widget_2", "bar_3", "widget_4", "widget_5", "tracker" ]
+        opacity = 0.0
+        padding = 0.0
+        widget_spacing = 8
+
+        [[bar.default.capsule_group]]
+        accordion = true
+        accordion_direction = "start"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [ "bar", "printer_2", "widget", "widget_8", "widget_9", "widget_7", "widget_3" ]
         opacity = 0.0
         padding = 0.0
         widget_spacing = 8
@@ -107,13 +119,13 @@ order = [ "default", "gamemode" ]
         "notifications",
         "control-center"
     ]
-    font_scale = 0.91999998688697815
+    font_scale = 0.9199999868869781
     font_weight = 400
     hover_highlight = false
     margin_ends = 0
     padding = 16
     radius = 0
-    scale = 1.2000000104308128
+    scale = 1.1000000089406967
     shadow = false
     start = [ "launcher", "workspaces" ]
     thickness = 45
@@ -125,11 +137,14 @@ warning_threshold = 10
     [battery.device."/org/freedesktop/UPower/devices/battery_hidpp_battery_0"]
     warning_threshold = 0
 
+[bluetooth]
+connect_when_enabled = true
+
 [brightness]
-enable_ddcutil = false
+enable_ddcutil = true
 ignore_mmids = []
 minimum_brightness = 0.0
-sync_all_monitors = false
+sync_all_monitors = true
 
 [calendar]
 enabled = true
@@ -155,7 +170,7 @@ show_session_button = true
 show_shortcut_labels = false
 sidebar = "compact"
 sidebar_section = "compact"
-width = 720
+width = 800
 
     [control_center.calendar]
     show_events_card = true
@@ -177,31 +192,34 @@ width = 720
     type = "andrewdems/printers:toggle"
 
     [[control_center.shortcuts]]
-    type = "wallpaper"
+    type = "yocraft/custom-shortcut:shortcut"
 
 [desktop_widgets]
-enabled = false
+enabled = true
 schema_version = 2
+widget_order = []
 
     [desktop_widgets.grid]
     cell_size = 16
     major_interval = 4
     visible = true
 
+    [desktop_widgets.widget]
+
 [dock]
 active_monitor_only = true
 active_opacity = 1.0
 active_scale = 1.0
 auto_hide = true
-background_opacity = 0.80000000000000004
+background_opacity = 0.8
 border = "outline_variant"
 border_width = 0.0
 concave_edge_corners = false
 cross_axis_padding = 8
 enabled = true
 icon_size = 48
-inactive_opacity = 0.79999998211860657
-inactive_scale = 0.84999999999999998
+inactive_opacity = 0.7999999821186066
+inactive_scale = 0.85
 item_spacing = 0
 launcher_custom_image = "/home/gravityboots/Pictures/Icons/CachyOS.svg"
 launcher_custom_image_colorize = false
@@ -213,7 +231,7 @@ magnification_scale = 1.45
 main_axis_padding = 8
 margin_edge = 4
 margin_ends = 0
-pinned = [ "zen", "codium", "org.gnome.Nautilus", "kitty", "spotify", "vesktop", "org.prismlauncher.PrismLauncher" ]
+pinned = [ "zen", "codium", "org.gnome.Nautilus", "kitty", "spotify", "vesktop", "discord", "org.prismlauncher.PrismLauncher" ]
 position = "bottom"
 radius = 16
 radius_bottom_left = 16
@@ -319,11 +337,13 @@ sunset = ""
 allow_empty_password = false
 blur_intensity = 0.5
 blurred_desktop = false
+edge_smoothness = 0.0
 enabled = true
 fingerprint = true
 lock_before_suspend = true
 monitors = []
-tint_intensity = 0.29999999999999999
+tint_intensity = 0.3
+transition = [ "disc", "melt", "wipe" ]
 wallpaper = ""
 
 [lockscreen_widgets]
@@ -345,12 +365,12 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 512.0
-    cy = 586.0
+    cx = 1280.0
+    cy = 824.0626220703125
     enabled = true
     output = "HDMI-A-1"
-    placement_height = 768.0
-    placement_width = 1024.0
+    placement_height = 1080.0
+    placement_width = 2560.0
     rotation = 0.0
     type = "login_box"
 
@@ -366,6 +386,8 @@ widget_order = [
         show_keyboard_layout = true
         show_login_button = true
         show_media = true
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = true
         show_weather = true
@@ -384,16 +406,18 @@ widget_order = [
 
         [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
         background_color = "surface_container"
-        background_opacity = 0.80000000000000004
+        background_opacity = 0.8
         background_radius = 16.0
         center_password_text = false
-        input_opacity = 0.80000000000000004
+        input_opacity = 0.8
         input_radius = 8.0
         layout = "regular"
         show_caps_lock = true
         show_keyboard_layout = true
         show_login_button = true
         show_media = false
+        show_media_controls = true
+        show_password_reveal = true
         show_session_buttons = true
         show_unlock_hint = false
         show_weather = false
@@ -418,7 +442,7 @@ widget_order = [
         background_radius = 24
         center_text = true
         color = "on_surface"
-        font_family = "WenQuanYi Zen Hei Sharp"
+        font_family = "IoskeleyMonoTerm NFM Light"
         format = "{:%H:%M}"
         shadow = false
 
@@ -436,7 +460,7 @@ widget_order = [
 
         [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
         background = false
-        font_family = "GeistMono Nerd Font Mono"
+        font_family = "IoskeleyMonoTerm NFM Light"
         format = "{:%a, %h %d}"
         shadow = true
         timezone = "UTC"
@@ -465,7 +489,7 @@ temperature_day = 6500
 temperature_night = 4000
 
 [notification]
-background_opacity = 0.79999998211860657
+background_opacity = 0.7999999821186066
 border = false
 collapse_on_dismiss = true
 enable_daemon = true
@@ -482,16 +506,17 @@ show_actions = true
 show_app_name = true
 
 [osd]
-background_opacity = 0.79999998211860657
+background_opacity = 0.7999999821186066
 border = false
 enabled = true
+hide_delay_ms = 1000
 monitors = []
 offset_x = 20
 offset_y = 8
 orientation = "horizontal"
 position = "top_center"
 position_vertical = "top_center"
-scale = 0.90000000596046448
+scale = 1.0000000074505806
 
     [osd.kinds]
     bluetooth = true
@@ -526,12 +551,45 @@ hub_layer = "overlay"
 notify_on_change = false
 wallpaper_dir = "/home/gravityboots/Pictures/Wallpapers/Disabled"
 
+[plugin_settings."blackbartblues/keymap"]
+panel_placement = "attached"
+
+[plugin_settings."cleboost/anilist"]
+client_id = "57929"
+client_secret = "mz2VHKAfP1iVRr688psELQzBWkNPG65CIPMKwhoK"
+library_open_near_click = true
+library_placement = "attached"
+library_position = "auto"
+
+[plugin_settings."estvoid/sony_headphones"]
+panel_open_near_click = true
+panel_placement = "attached"
+panel_position = "auto"
+
+[plugin_settings."fel/agent-glow"]
+poll_interval = 5
+status_open_near_click = true
+status_placement = "attached"
+status_position = "auto"
+
 [plugin_settings."fel/ocr"]
 languages = "eng+deu+jpn"
 
 [plugin_settings."gravityboots/gwallcards"]
 deck_placement = "attached"
 info_placement = "attached"
+
+[plugin_settings."gustav0ar/drive-health"]
+drives_open_near_click = false
+drives_placement = "attached"
+drives_position = "auto"
+
+[plugin_settings."kenn/keybind-cheatsheet"]
+cheatsheet_placement = "attached"
+
+[plugin_settings."nilsonlinux/speedtest-meter"]
+speedtest_open_near_click = true
+speedtest_placement = "attached"
 
 [plugin_settings."noctalia/mpvpaper"]
 run_as_systemd = true
@@ -548,14 +606,26 @@ video_directory = "/home/gravityboots/Pictures/Wallpapers/"
 panel_open_near_click = true
 panel_placement = "attached"
 
+[plugin_settings."reaperhound/ambient-sounds"]
+main_placement = "attached"
+main_position = "auto"
+
+[plugin_settings."soulmanyes/workspace-restore"]
+panel_open_near_click = false
+panel_placement = "attached"
+
 [plugin_settings."tadomika_ari/w-engine"]
 sync_colors = false
 w-engine-panel_placement = "attached"
 
+[plugin_settings."yocraft/custom-shortcut"]
+icon = "air-conditioning-disabled"
+label = "Drive Health"
+onclick_cmd = "noctalia msg panel-toggle gustav0ar/drive-health:drives"
+
 [plugins]
 auto_update = "all"
 enabled = [
-    "noctalia/screen_recorder",
     "samuelskovbakke/calculator-plus",
     "noctalia/bitwarden",
     "profidev/hypr-screen-mirror",
@@ -567,15 +637,23 @@ enabled = [
     "alexander/game-launcher",
     "cleboost/anilist",
     "alexander/screen-toolkit",
-    "fel/agent-glow",
     "yocraft/custom-shortcut",
     "gustav0ar/drive-health",
     "liamwh/emoji-picker",
     "noctalia/kaomoji",
     "avivbintangaringga/nextboot-selector",
-    "riversyx/noctaproton-vpn",
     "tordex/processes",
-    "gravityboots/gwallcards"
+    "gravityboots/gwallcards",
+    "fel/agent-glow",
+    "gitgxldf1sh/proton-wireguard",
+    "reaperhound/ambient-sounds",
+    "0rgl/ask-claude",
+    "vn1k/cursor",
+    "vn1k/icons",
+    "omerfuyar/media-downloader",
+    "tausif/ncs-visualizer",
+    "conqazht/share-wifi",
+    "soulmanyes/workspace-restore"
 ]
 
     [[plugins.source]]
@@ -600,7 +678,6 @@ enabled = [
     name = "gravityboots"
 
 [shell]
-app_icon_colorize = false
 avatar_path = "/home/gravityboots/Pictures/Profile Pictures/Nanashi mumei pfp ☆.jpg"
 button_borders = true
 card_borders = false
@@ -614,7 +691,7 @@ corner_radius_scale = 1.5
 date_format = "%A, %x"
 disable_mipmaps = false
 external_ip_enabled = true
-font_family = "GeistMono Nerd Font Propo"
+font_family = "IoskeleyMono Nerd Font"
 input_borders = true
 launch_apps_as_systemd_services = false
 launch_apps_custom_command = ""
@@ -656,6 +733,7 @@ time_format = "{:%H:%M:%S}"
     show_app_actions = true
     show_app_origin_indicator = true
     show_icons = true
+    show_navigation_labels = false
     sort_by_usage = true
     width = 720
 
@@ -722,7 +800,7 @@ time_format = "{:%H:%M:%S}"
     [shell.session]
     grid = false
     grid_columns = 3
-    show_shortcuts = true
+    show_shortcuts = false
 
         [shell.session.power]
 
@@ -740,6 +818,8 @@ time_format = "{:%H:%M:%S}"
         action = "lock_and_suspend"
         countdown_seconds = 0.0
         enabled = true
+        glyph = "zzz"
+        label = "Suspend"
         shortcut = "2"
         variant = "default"
 
@@ -771,7 +851,7 @@ time_format = "{:%H:%M:%S}"
         variant = "destructive"
 
     [shell.shadow]
-    alpha = 0.55000000000000004
+    alpha = 0.55
     direction = "down"
 
     [shell.window_switcher]
@@ -831,18 +911,119 @@ source = "community"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = []
+    builtin_ids = [ "gtk3", "gtk4", "luciole", "qt" ]
     community_ids = []
-    enable_builtin_templates = false
-    enable_community_templates = false
+    enable_builtin_templates = true
+    enable_community_templates = true
 
         [theme.templates.user.hyprtab]
+        # disabled 2026-12-04: hyprtab is no longer installed and its input file is gone
         compare_to = ""
-        enabled = true
+        enabled = false
         hook_async = true
         index = 0
         input_path = "$XDG_CONFIG_HOME/noctalia/templates/hyprtab-colors.json"
         output_path = [ "$XDG_CONFIG_HOME/noctalia/hyprtab-colors.json" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = ""
+        pre_hook = ""
+
+        # ---- gNoct (gravityboots) custom templates, 2026-12-04. Sources: ~/.config/noctalia/templates/gnoct-* ----
+
+        [theme.templates.user.gnoct-gtk]
+        compare_to = ""
+        enabled = true
+        hook_async = true
+        index = 1
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-gtk/_color-palette-gnoct.scss"
+        output_path = [ "$XDG_DATA_HOME/gnoct-gtk/src/sass/_color-palette-gnoct.scss" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = "bash /home/gravityboots/.config/noctalia/templates/gnoct-gtk/build.sh {{ mode }}"
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-kvantum-config]
+        compare_to = ""
+        enabled = true
+        hook_async = true
+        index = 2
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-kvantum/gNoct-Kvantum.kvconfig.tmpl"
+        output_path = [ "$XDG_CONFIG_HOME/Kvantum/gNoct-Kvantum/gNoct-Kvantum.kvconfig" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = ""
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-kvantum-svg]
+        compare_to = ""
+        enabled = true
+        hook_async = true
+        index = 3
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-kvantum/gNoct-Kvantum.svg.tmpl"
+        output_path = [ "$XDG_CONFIG_HOME/Kvantum/gNoct-Kvantum/gNoct-Kvantum.svg" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = ""
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-kitty]
+        # disabled 2026-12-04: user switched back to their own config for this app
+        compare_to = ""
+        enabled = false
+        hook_async = true
+        index = 4
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-kitty/gnoct.conf"
+        output_path = [ "$XDG_CONFIG_HOME/kitty/themes/gnoct.conf" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = "pkill -USR1 -x kitty || true"
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-zen]
+        # disabled 2026-12-04: user switched back to their own config for this app
+        compare_to = ""
+        enabled = false
+        hook_async = true
+        index = 5
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-zen/gnoct-colors.css"
+        output_path = [ "$XDG_CONFIG_HOME/zen/wnr8x8fv.Gravitarch/chrome/gnoct-colors.css" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = ""
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-vscodium]
+        compare_to = ""
+        enabled = true
+        hook_async = true
+        index = 6
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-vscodium/gnoct-color-theme.json"
+        output_path = [ "/home/gravityboots/.vscode-oss/extensions/gravityboots.gnoct-theme/themes/gnoct-color-theme.json" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = ""
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-obsidian]
+        compare_to = ""
+        enabled = true
+        hook_async = true
+        index = 7
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-obsidian/gnoct.css"
+        output_path = [ "/mnt/C/Users/manud/Desktop/Manu/Obsidian/gVault/.obsidian/snippets/gnoct.css" ]
+        output_path_dynamic = ""
+        post_action = ""
+        post_hook = ""
+        pre_hook = ""
+
+        [theme.templates.user.gnoct-libadwaita]
+        compare_to = ""
+        enabled = true
+        hook_async = true
+        index = 8
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/gnoct-libadwaita/gnoct-libadwaita.css"
+        output_path = [ "$XDG_CONFIG_HOME/gtk-4.0/gnoct-libadwaita.css" ]
         output_path_dynamic = ""
         post_action = ""
         post_hook = ""
@@ -857,7 +1038,7 @@ enabled = true
 fill_color = ""
 fill_mode = "crop"
 per_monitor_directories = false
-transition = [ "disc" ]
+transition = [ "disc", "melt", "wipe" ]
 transition_duration = 1500.0
 transition_on_startup = true
 
@@ -871,6 +1052,9 @@ transition_on_startup = true
     path = "/home/gravityboots/Pictures/Wallpapers/wallhaven-853vk2.jpg"
 
     [wallpaper.last]
+    path = "/home/gravityboots/Pictures/Wallpapers/wallhaven-d8dmrg.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
     path = "/home/gravityboots/Pictures/Wallpapers/wallhaven-d8dmrg.jpg"
 
     [wallpaper.monitors.eDP-1]
@@ -888,6 +1072,19 @@ max_length = 260.0
 min_length = 80.0
 title_scroll = "none"
 type = "active_window"
+
+[widget.ambient-sounds]
+type = "reaperhound/ambient-sounds:ambient-sounds"
+
+[widget.audio_visualizer]
+bands = 7
+width = 48
+
+[widget.bar]
+type = "gitgxldf1sh/proton-wireguard:bar"
+
+[widget.bar_3]
+type = "soulmanyes/workspace-restore:bar"
 
 [widget.battery]
 show_label = false
@@ -918,6 +1115,12 @@ type = "sysmon"
 format = "{:%a %d %b}"
 type = "clock"
 
+[widget.indicator]
+type = "fel/agent-glow:indicator"
+
+[widget.indicator_2]
+type = "fel/agent-glow:indicator"
+
 [widget.input_volume]
 device = "input"
 type = "volume"
@@ -940,10 +1143,15 @@ show_scroll_lock = false
 type = "lock_keys"
 
 [widget.media]
+album_art_only = true
 art_size = 16.0
+hide_when_idle = true
+hide_when_no_media = true
 max_length = 220.0
 min_length = 80.0
-title_scroll = "none"
+rotate_album_art = true
+scale = 1.5
+title_scroll = "on_hover"
 type = "media"
 
 [widget.mpvpaper]
@@ -970,6 +1178,9 @@ device = "output"
 type = "volume"
 
 [widget.printer]
+type = "andrewdems/printers:printer"
+
+[widget.printer_2]
 type = "andrewdems/printers:printer"
 
 [widget.privacy]
@@ -1029,6 +1240,21 @@ type = "thepunkoff/pomodoro:widget"
 
 [widget.widget_3]
 type = "alexander/screen-toolkit:widget"
+
+[widget.widget_4]
+type = "vn1k/icons:widget"
+
+[widget.widget_5]
+type = "vn1k/cursor:widget"
+
+[widget.widget_7]
+type = "tordex/processes:widget"
+
+[widget.widget_8]
+type = "omerfuyar/media-downloader:widget"
+
+[widget.widget_9]
+type = "conqazht/share-wifi:widget"
 
 [widget.workspaces]
 empty_color = "outline_variant"

@@ -10,8 +10,12 @@ hl.window_rule({ match = { class = "kitty" },       min_size = "100 100" })
 
 -- Scrolling
 hl.window_rule({ match = { class = "zen" },                     scrolling_width = 1.0})
+hl.window_rule({ match = { class = "brave" },                   scrolling_width = 1.0})
 hl.window_rule({ match = { class = "vesktop" },                 scrolling_width = 1.0})
+hl.window_rule({ match = { class = "discord" },                 scrolling_width = 1.0})
 hl.window_rule({ match = { class = "codium" },                  scrolling_width = 1.0})
+hl.window_rule({ match = { class = "nautilus" },                scrolling_width = 1.0})
+hl.window_rule({ match = { class = "com.anthropic.Claude" },    scrolling_width = 1.0})
 hl.window_rule({ match = { class = "md.obsidian.Obsidian" },    scrolling_width = 1.0})
 
 -- Float + center + size (+ opacity)
@@ -25,8 +29,10 @@ hl.window_rule({ match = { class = "soundux" },                                 
 -- Opacity only
 hl.window_rule({ match = { class = "^(Spotify)$" },             opacity = "0.90 0.90" })
 hl.window_rule({ match = { class = "^(vesktop)$" },             opacity = "0.90 0.90" })
+hl.window_rule({ match = { class = "^(discord)$" },             opacity = "0.90 0.90" })
 hl.window_rule({ match = { class = "^(Termius)$" },             opacity = "0.90 0.90" })
 hl.window_rule({ match = { class = "codium" },                  opacity = "0.90 0.90" })
+hl.window_rule({ match = { class = "com.anthropic.Claude" },    opacity = "0.90 0.90" })
 -- hl.window_rule({ match = { class = "^(org.gnome.Nautilus)$" },  opacity = "0.90 0.90" })
 -- hl.window_rule({ match = { class = "blueman-manager" },         opacity = "0.90 0.90" })
 
